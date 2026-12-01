@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="580" viewBox="0 0 1120 580" role="img" aria-label="合成材料经来源校验、法律抽取、SQLite关系库，再进入隔离反馈与版本门禁">
+<rect width="1120" height="580" rx="18" fill="#f5f8fa"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" fill="#143d46">
+<text x="40" y="54" font-size="28" font-weight="bold">从原文证据，到可回退的知识版本</text>
+<text x="40" y="86" font-size="16" fill="#4c6870">Independent rebuild · Python standard library · Synthetic fixtures only</text>
+<g fill="white" stroke="#c9dce0" stroke-width="2">
+<rect x="40" y="125" width="230" height="125" rx="10"/><rect x="310" y="125" width="230" height="125" rx="10"/>
+<rect x="580" y="125" width="230" height="125" rx="10"/><rect x="850" y="125" width="230" height="125" rx="10"/>
+</g>
+<g font-size="20" font-weight="bold"><text x="58" y="162">合成 HTML</text><text x="328" y="162">来源代理 / URLDoc</text><text x="598" y="162">法律证据抽取</text><text x="868" y="162">SQLite 证据库</text></g>
+<g font-size="15"><text x="58" y="196">虚构当事人 / 文号</text><text x="58" y="222">固定版本公开法条摘录</text>
+<text x="328" y="196">域名 + 当事人 + 文号</text><text x="328" y="222">正文 SHA256 / 分流</text>
+<text x="598" y="196">条项 / 依据角色 / 偏移</text><text x="598" y="222">缺失与歧义 → REVIEW</text>
+<text x="868" y="196">案例 → 证据 → 条文</text><text x="868" y="222">JOIN → 来源与正文</text></g>
+<g stroke="#168781" stroke-width="3" fill="#168781"><path d="M274 187h28m-6-5 6 5-6 5"/><path d="M544 187h28m-6-5 6 5-6 5"/><path d="M814 187h28m-6-5 6 5-6 5"/></g>
+<text x="40" y="300" font-size="17">检索评分采用字符集合 Jaccard，反馈与公共知识分开</text>
+<g stroke="#c9dce0" stroke-width="2"><rect x="40" y="325" width="320" height="145" rx="10" fill="#e6f4f1"/><rect x="400" y="325" width="680" height="145" rx="10" fill="white"/></g>
+<text x="60" y="361" font-size="21" font-weight="bold">personal：只影响本人</text>
+<text x="60" y="398" font-size="16">用户 A：反馈 → 分数与排序改变</text>
+<text x="60" y="429" font-size="16">用户 B：分数与排序保持不变</text>
+<text x="420" y="361" font-size="21" font-weight="bold">public_candidate：审核和发布都需要门禁</text>
+<text x="420" y="398" font-size="16">待审 → 审核 → 候选快照 → 合成留出集 → 发布</text>
+<text x="420" y="429" font-size="16">评测失败阻止发布；rollback恢复实际查询快照与分数</text>
+<path d="M1000 254v58" stroke="#168781" stroke-width="3"/>
+<text x="40" y="524" font-size="17" fill="#5b7077">本地 fixture 模拟，未抓取监管网站；合成机制测试不代表生产检索效果</text>
+<text x="40" y="554" font-size="14" fill="#5b7077">历史团队产品 ≠ 当前独立演示。无真实案例、内部库、模型权重或团队源码。</text>
+</g></svg>

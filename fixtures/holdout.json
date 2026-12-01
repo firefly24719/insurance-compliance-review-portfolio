@@ -1,0 +1,5 @@
+[
+  {"id":"H1","query":"投保领取合同以外补贴加油券","relevant_ids":["SYN-GENERAL","SYN-GIFT","SYN-NEW-GIFT"]},
+  {"id":"H2","query":"提供虚假报告和报表资料","relevant_ids":["SYN-REPORT"]},
+  {"id":"H3","query":"编制虚假的文件资料","relevant_ids":["SYN-REPORT"]}
+]

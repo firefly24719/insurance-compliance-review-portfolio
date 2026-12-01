@@ -1,0 +1,18 @@
+{
+  "fresh_directory_run": true,
+  "third_party_site_packages_disabled": true,
+  "clean_room_exit": 0,
+  "tests_run": 24,
+  "failures": 0,
+  "errors": 0,
+  "svg_xml_valid": 2,
+  "broken_local_links": [],
+  "all_python_compiled": true,
+  "public_scan": {
+    "passed": true,
+    "violations": [],
+    "scope": "allowlist and text scan; award excerpt included, internal evidence files excluded; image requires separate visual review",
+    "no_network_in_demos": true
+  },
+  "scope": "fresh directory on same OS/Python, not a cross-platform OS validation"
+}

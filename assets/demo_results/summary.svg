@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" role="img" aria-label="本地实际运行结果">
+    <rect width="1000" height="260" rx="14" fill="#143d46"/>
+    <g font-family="Microsoft YaHei,Arial,sans-serif" fill="white">
+    <text x="30" y="45" font-size="24">本地实跑 · 合成数据 · 无联网</text>
+    <text x="30" y="100" font-size="22">Tests: 24 / Failures: 0 / Errors: 0</text>
+    <text x="30" y="143" font-size="19">SQLite JOIN: 2 relations · A changes · B isolated</text>
+    <text x="30" y="184" font-size="19">Bad release blocked · Good release published · Rollback restored</text>
+    <text x="30" y="225" font-size="15" fill="#b8ddd7">机制检查，不是检索准确率或生产系统性能</text>
+    </g></svg>

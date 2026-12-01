@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "violations": [],
+  "scope": "allowlist and text scan; award excerpt included, internal evidence files excluded; image requires separate visual review",
+  "no_network_in_demos": true
+}

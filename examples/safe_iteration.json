@@ -1,0 +1,284 @@
+{
+  "synthetic": true,
+  "personal_query": "投保领取补贴",
+  "a_before": [
+    {
+      "case_id": "SYN-GENERAL",
+      "base_score": 0.375,
+      "personal_score": 0,
+      "score": 0.375
+    },
+    {
+      "case_id": "SYN-GIFT",
+      "base_score": 0.047619,
+      "personal_score": 0,
+      "score": 0.047619
+    },
+    {
+      "case_id": "SYN-REPORT",
+      "base_score": 0.0,
+      "personal_score": 0,
+      "score": 0.0
+    }
+  ],
+  "a_after": [
+    {
+      "case_id": "SYN-GIFT",
+      "base_score": 0.047619,
+      "personal_score": 1.0,
+      "score": 1.047619
+    },
+    {
+      "case_id": "SYN-GENERAL",
+      "base_score": 0.375,
+      "personal_score": 0,
+      "score": 0.375
+    },
+    {
+      "case_id": "SYN-REPORT",
+      "base_score": 0.0,
+      "personal_score": 0,
+      "score": 0.0
+    }
+  ],
+  "a_personal_disabled": [
+    {
+      "case_id": "SYN-GENERAL",
+      "base_score": 0.375,
+      "personal_score": 0,
+      "score": 0.375
+    },
+    {
+      "case_id": "SYN-GIFT",
+      "base_score": 0.047619,
+      "personal_score": 0,
+      "score": 0.047619
+    },
+    {
+      "case_id": "SYN-REPORT",
+      "base_score": 0.0,
+      "personal_score": 0,
+      "score": 0.0
+    }
+  ],
+  "b_before": [
+    {
+      "case_id": "SYN-GENERAL",
+      "base_score": 0.375,
+      "personal_score": 0,
+      "score": 0.375
+    },
+    {
+      "case_id": "SYN-GIFT",
+      "base_score": 0.047619,
+      "personal_score": 0,
+      "score": 0.047619
+    },
+    {
+      "case_id": "SYN-REPORT",
+      "base_score": 0.0,
+      "personal_score": 0,
+      "score": 0.0
+    }
+  ],
+  "b_after": [
+    {
+      "case_id": "SYN-GENERAL",
+      "base_score": 0.375,
+      "personal_score": 0,
+      "score": 0.375
+    },
+    {
+      "case_id": "SYN-GIFT",
+      "base_score": 0.047619,
+      "personal_score": 0,
+      "score": 0.047619
+    },
+    {
+      "case_id": "SYN-REPORT",
+      "base_score": 0.0,
+      "personal_score": 0,
+      "score": 0.0
+    }
+  ],
+  "cross_account_read_denied": true,
+  "unapproved_build_blocked": true,
+  "failed_release_blocked": true,
+  "failed_evaluation": {
+    "split": "synthetic_holdout_v1",
+    "rows": 3,
+    "correct": 0,
+    "baseline_correct": 3,
+    "passed": false,
+    "snapshot_hash": "fecee0c48c37ac7fb2a7c76615b4db1ab394daf9512319a3904067f951bf1517",
+    "holdout_hash": "30fd0dfff7736824638a18262ff450a34165119531c076aeb1b9e0d336c7c11b",
+    "predictions": [
+      {
+        "query_id": "H1",
+        "predicted": "SYN-BAD",
+        "relevant_ids": [
+          "SYN-GENERAL",
+          "SYN-GIFT",
+          "SYN-NEW-GIFT"
+        ],
+        "correct": false,
+        "baseline_correct": true
+      },
+      {
+        "query_id": "H2",
+        "predicted": "SYN-BAD",
+        "relevant_ids": [
+          "SYN-REPORT"
+        ],
+        "correct": false,
+        "baseline_correct": true
+      },
+      {
+        "query_id": "H3",
+        "predicted": "SYN-BAD",
+        "relevant_ids": [
+          "SYN-REPORT"
+        ],
+        "correct": false,
+        "baseline_correct": true
+      }
+    ],
+    "scope": "mechanism_only_not_statistical_retrieval_quality"
+  },
+  "passed_evaluation": {
+    "split": "synthetic_holdout_v1",
+    "rows": 3,
+    "correct": 3,
+    "baseline_correct": 3,
+    "passed": true,
+    "snapshot_hash": "be9ceb98345633af3b9a433a8f2a84f5597fbf7cc4b4189a58f8b9bbc956a6f0",
+    "holdout_hash": "30fd0dfff7736824638a18262ff450a34165119531c076aeb1b9e0d336c7c11b",
+    "predictions": [
+      {
+        "query_id": "H1",
+        "predicted": "SYN-NEW-GIFT",
+        "relevant_ids": [
+          "SYN-GENERAL",
+          "SYN-GIFT",
+          "SYN-NEW-GIFT"
+        ],
+        "correct": true,
+        "baseline_correct": true
+      },
+      {
+        "query_id": "H2",
+        "predicted": "SYN-REPORT",
+        "relevant_ids": [
+          "SYN-REPORT"
+        ],
+        "correct": true,
+        "baseline_correct": true
+      },
+      {
+        "query_id": "H3",
+        "predicted": "SYN-REPORT",
+        "relevant_ids": [
+          "SYN-REPORT"
+        ],
+        "correct": true,
+        "baseline_correct": true
+      }
+    ],
+    "scope": "mechanism_only_not_statistical_retrieval_quality"
+  },
+  "public_before": [
+    {
+      "case_id": "SYN-GENERAL",
+      "base_score": 0.318182,
+      "personal_score": 0,
+      "score": 0.318182
+    },
+    {
+      "case_id": "SYN-GIFT",
+      "base_score": 0.208333,
+      "personal_score": 0,
+      "score": 0.208333
+    },
+    {
+      "case_id": "SYN-REPORT",
+      "base_score": 0.035714,
+      "personal_score": 0,
+      "score": 0.035714
+    }
+  ],
+  "public_after_publish": [
+    {
+      "case_id": "SYN-NEW-GIFT",
+      "base_score": 1.0,
+      "personal_score": 0,
+      "score": 1.0
+    },
+    {
+      "case_id": "SYN-GENERAL",
+      "base_score": 0.318182,
+      "personal_score": 0,
+      "score": 0.318182
+    },
+    {
+      "case_id": "SYN-GIFT",
+      "base_score": 0.208333,
+      "personal_score": 0,
+      "score": 0.208333
+    },
+    {
+      "case_id": "SYN-REPORT",
+      "base_score": 0.035714,
+      "personal_score": 0,
+      "score": 0.035714
+    }
+  ],
+  "public_after_rollback": [
+    {
+      "case_id": "SYN-GENERAL",
+      "base_score": 0.318182,
+      "personal_score": 0,
+      "score": 0.318182
+    },
+    {
+      "case_id": "SYN-GIFT",
+      "base_score": 0.208333,
+      "personal_score": 0,
+      "score": 0.208333
+    },
+    {
+      "case_id": "SYN-REPORT",
+      "base_score": 0.035714,
+      "personal_score": 0,
+      "score": 0.035714
+    }
+  ],
+  "rollback_results_identical": true,
+  "active_version": 1,
+  "events": [
+    {
+      "seq": 1,
+      "action": "publish_blocked",
+      "from_version": 1,
+      "to_version": 2,
+      "operator": "operator",
+      "detail": "missing_or_failed_evaluation"
+    },
+    {
+      "seq": 2,
+      "action": "publish",
+      "from_version": 1,
+      "to_version": 3,
+      "operator": "operator",
+      "detail": "holdout_guard_passed"
+    },
+    {
+      "seq": 3,
+      "action": "rollback",
+      "from_version": 3,
+      "to_version": 1,
+      "operator": "operator",
+      "detail": "restored_snapshot_membership_and_scores"
+    }
+  ],
+  "limit": "public synthetic holdout, mechanism demonstration only"
+}

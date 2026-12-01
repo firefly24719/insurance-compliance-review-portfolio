@@ -1,0 +1,17 @@
+{
+  "tests_run": 24,
+  "failures": 0,
+  "errors": 0,
+  "original_round1_tests": 7,
+  "compileall_passed": true,
+  "source_relation_rows": 2,
+  "source_network_requests": 0,
+  "account_isolation": true,
+  "personal_ranking_changed": true,
+  "pending_blocked": true,
+  "failed_release_blocked": true,
+  "rollback_results_restored": true,
+  "runtime_sqlite": "new temporary files, removed after use",
+  "python": "3.13.5",
+  "scope": "synthetic mechanism checks, not production or statistical benchmark"
+}
